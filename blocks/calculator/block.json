@@ -1,0 +1,18 @@
+{
+  "apiVersion": 3,
+  "name": "redwca1i/calculator",
+  "title": "Redwood Calculator",
+  "category": "widgets",
+  "icon": "calculator",
+  "description": "Insert an individual Redwood calculator.",
+  "textdomain": "redwood-calculators-100-in-one",
+  "attributes": {
+    "id": {
+      "type": "string",
+      "default": "emi"
+    }
+  },
+  "editorScript": "file:./editor.js",
+  "render": "file:./render.php",
+  "editorStyle": "file:./editor.css"
+}

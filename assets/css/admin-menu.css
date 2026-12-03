@@ -1,0 +1,12 @@
+/* Scope sizing to the Redwood top-level menu, including collapsed admin menus. */
+#adminmenu #toplevel_page_redwca1i-calculators > a .wp-menu-image img {
+    box-sizing: content-box !important;
+    width: 20px !important;
+    height: 20px !important;
+    max-width: 20px !important;
+    max-height: 20px !important;
+    padding: 0 !important;
+    margin: 7px 0 0 !important;
+    vertical-align: top;
+    object-fit: contain;
+}

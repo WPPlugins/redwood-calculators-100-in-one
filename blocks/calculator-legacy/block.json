@@ -1,0 +1,21 @@
+{
+  "apiVersion": 3,
+  "name": "redwood/calculator",
+  "title": "Redwood Calculator",
+  "category": "widgets",
+  "icon": "calculator",
+  "description": "Insert an individual Redwood calculator.",
+  "textdomain": "redwood-calculators-100-in-one",
+  "attributes": {
+    "id": {
+      "type": "string",
+      "default": "emi"
+    }
+  },
+  "editorScript": "file:../calculator/editor.js",
+  "render": "file:../calculator/render.php",
+  "editorStyle": "file:../calculator/editor.css",
+  "supports": {
+    "inserter": false
+  }
+}
